@@ -54,6 +54,16 @@ flowchart TD
 
 ---
 
+## 📊 Workflow Diagram
+
+Below is the visual representation of the AgentGPT workflow:
+
+![AgentGPT Workflow](/AgentGPT_Workflow.png)
+
+This diagram illustrates how user input is routed through various agents to produce the final output.
+
+---
+
 ## ⚡ Tech Stack
 
 - [n8n](https://n8n.io/) (automation + AI Agent Orchestration)
